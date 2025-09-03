@@ -1,48 +1,31 @@
-# AI Coding Tutor
+# 🤖 AI Coding Tutor
 
-An interactive AI-powered coding tutor that helps users learn programming concepts through personalized instruction and real-time feedback.
+An **AI-powered coding tutor** that helps learners improve their programming skills through interactive lessons, code feedback, and real-time assistance.  
+This project leverages modern **AI/ML models** and provides a user-friendly interface for coding practice.
 
-## Prerequisites
+---
 
-- Python 3.8 or higher
-- pip (Python package installer)
+## ✨ Features
 
-## Setup Instructions
+- 💡 **Interactive Learning** – Practice coding with guided exercises.  
+- 🧠 **AI Feedback** – Get instant insights and corrections on your code.  
+- 📚 **Multi-Language Support** – Learn Python, JavaScript, and more (configurable).  
+- 🎯 **Personalized Roadmap** – Tracks user progress and suggests learning paths.  
+- 🌐 **Web/CLI Interface** – Run as a web app or simple command-line tool.  
 
-1. Create a virtual environment:
-```bash
-python -m venv venv
-```
+---
 
-2. Activate the virtual environment:
-```bash
-# On Windows
-venv\Scripts\activate
-```
-```bash
-# On Mac
-source venv/bin/activate
-```
+## 🛠️ Tech Stack
 
-3. Install the required dependencies:
-```bash
-pip install -r requirements.txt
-```
+- **Language:** Python (Backend), JavaScript (Frontend if applicable)  
+- **AI/ML:** OpenAI API / Custom LLM (depending on integration)  
+- **Frameworks:** Flask / FastAPI / Django (choose based on your setup)  
+- **Database:** SQLite / PostgreSQL / MongoDB (if persistence is required)  
 
-## Running the Application
+---
 
-The application consists of two main components that need to be run separately:
+## 🙋‍♂️ Author
 
-1. Start the Parlant server:
-```bash
-parlant-server --module "service"
-```
-
-2. In a new terminal window, activate the virtual environment again and run the Streamlit frontend:
-```bash
-streamlit run Home.py
-```
-
-## Support
-
-If you encounter any issues or have questions, please open an issue in the repository.
+Kardam Singhal  
+🔗 [LinkedIn](https://www.linkedin.com/in/kardamsinghal)  
+📫 Email: kardamsinghalllll@gmail.com
